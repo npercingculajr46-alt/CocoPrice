@@ -1,0 +1,241 @@
+﻿date,year,month,municipality,province,region,commodity,farmgate_price_php_per_kg,monthly_production_kg,price_unit,data_status
+2016-01-01,2016,1,Rosario,Agusan del Sur,Caraga,Coconut Mature,8.29,65057,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-01-01,2016,1,Rosario,Agusan del Sur,Caraga,Copra,26.26,11616,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-02-01,2016,2,Rosario,Agusan del Sur,Caraga,Coconut Mature,7.48,65892,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-02-01,2016,2,Rosario,Agusan del Sur,Caraga,Copra,27.06,12230,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-03-01,2016,3,Rosario,Agusan del Sur,Caraga,Coconut Mature,8.57,70165,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-03-01,2016,3,Rosario,Agusan del Sur,Caraga,Copra,27.71,14969,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-04-01,2016,4,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.96,83936,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-04-01,2016,4,Rosario,Agusan del Sur,Caraga,Copra,25.17,15647,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-05-01,2016,5,Rosario,Agusan del Sur,Caraga,Coconut Mature,8.35,78422,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-05-01,2016,5,Rosario,Agusan del Sur,Caraga,Copra,24.91,15736,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-06-01,2016,6,Rosario,Agusan del Sur,Caraga,Coconut Mature,8.94,70327,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-06-01,2016,6,Rosario,Agusan del Sur,Caraga,Copra,26.32,16511,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-07-01,2016,7,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.08,74164,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-07-01,2016,7,Rosario,Agusan del Sur,Caraga,Copra,23.66,14117,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-08-01,2016,8,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.72,71126,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-08-01,2016,8,Rosario,Agusan del Sur,Caraga,Copra,25.49,13850,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-09-01,2016,9,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.26,68599,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-09-01,2016,9,Rosario,Agusan del Sur,Caraga,Copra,27.00,12942,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-10-01,2016,10,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.48,62882,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-10-01,2016,10,Rosario,Agusan del Sur,Caraga,Copra,27.23,11491,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-11-01,2016,11,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.30,66046,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-11-01,2016,11,Rosario,Agusan del Sur,Caraga,Copra,26.87,11751,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-12-01,2016,12,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.80,69136,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2016-12-01,2016,12,Rosario,Agusan del Sur,Caraga,Copra,27.52,11508,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-01-01,2017,1,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.54,72536,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-01-01,2017,1,Rosario,Agusan del Sur,Caraga,Copra,31.37,13291,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-02-01,2017,2,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.43,66311,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-02-01,2017,2,Rosario,Agusan del Sur,Caraga,Copra,31.76,13532,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-03-01,2017,3,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.60,75456,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-03-01,2017,3,Rosario,Agusan del Sur,Caraga,Copra,31.01,14228,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-04-01,2017,4,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.38,76781,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-04-01,2017,4,Rosario,Agusan del Sur,Caraga,Copra,34.71,17068,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-05-01,2017,5,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.18,80513,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-05-01,2017,5,Rosario,Agusan del Sur,Caraga,Copra,29.62,17913,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-06-01,2017,6,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.24,80246,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-06-01,2017,6,Rosario,Agusan del Sur,Caraga,Copra,32.75,17466,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-07-01,2017,7,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.29,85942,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-07-01,2017,7,Rosario,Agusan del Sur,Caraga,Copra,32.42,13710,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-08-01,2017,8,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.54,72366,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-08-01,2017,8,Rosario,Agusan del Sur,Caraga,Copra,28.99,14642,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-09-01,2017,9,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.30,65986,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-09-01,2017,9,Rosario,Agusan del Sur,Caraga,Copra,30.41,13060,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-10-01,2017,10,Rosario,Agusan del Sur,Caraga,Coconut Mature,8.68,67716,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-10-01,2017,10,Rosario,Agusan del Sur,Caraga,Copra,28.79,13122,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-11-01,2017,11,Rosario,Agusan del Sur,Caraga,Coconut Mature,8.36,67808,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-11-01,2017,11,Rosario,Agusan del Sur,Caraga,Copra,30.81,12520,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-12-01,2017,12,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.03,59663,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2017-12-01,2017,12,Rosario,Agusan del Sur,Caraga,Copra,29.60,11116,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-01-01,2018,1,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.52,71676,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-01-01,2018,1,Rosario,Agusan del Sur,Caraga,Copra,27.96,12864,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-02-01,2018,2,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.77,70402,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-02-01,2018,2,Rosario,Agusan del Sur,Caraga,Copra,33.64,13183,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-03-01,2018,3,Rosario,Agusan del Sur,Caraga,Coconut Mature,11.03,86834,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-03-01,2018,3,Rosario,Agusan del Sur,Caraga,Copra,31.39,14902,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-04-01,2018,4,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.80,82704,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-04-01,2018,4,Rosario,Agusan del Sur,Caraga,Copra,30.85,15636,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-05-01,2018,5,Rosario,Agusan del Sur,Caraga,Coconut Mature,8.85,76468,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-05-01,2018,5,Rosario,Agusan del Sur,Caraga,Copra,33.03,15229,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-06-01,2018,6,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.74,79737,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-06-01,2018,6,Rosario,Agusan del Sur,Caraga,Copra,31.96,14701,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-07-01,2018,7,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.34,72887,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-07-01,2018,7,Rosario,Agusan del Sur,Caraga,Copra,30.81,14847,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-08-01,2018,8,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.17,71842,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-08-01,2018,8,Rosario,Agusan del Sur,Caraga,Copra,28.14,14353,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-09-01,2018,9,Rosario,Agusan del Sur,Caraga,Coconut Mature,8.25,65257,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-09-01,2018,9,Rosario,Agusan del Sur,Caraga,Copra,31.51,11695,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-10-01,2018,10,Rosario,Agusan del Sur,Caraga,Coconut Mature,8.77,73006,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-10-01,2018,10,Rosario,Agusan del Sur,Caraga,Copra,31.62,13913,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-11-01,2018,11,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.59,71078,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-11-01,2018,11,Rosario,Agusan del Sur,Caraga,Copra,30.03,12389,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-12-01,2018,12,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.14,67167,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2018-12-01,2018,12,Rosario,Agusan del Sur,Caraga,Copra,28.80,10634,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-01-01,2019,1,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.85,62703,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-01-01,2019,1,Rosario,Agusan del Sur,Caraga,Copra,27.30,14679,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-02-01,2019,2,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.11,69921,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-02-01,2019,2,Rosario,Agusan del Sur,Caraga,Copra,29.97,14586,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-03-01,2019,3,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.91,78724,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-03-01,2019,3,Rosario,Agusan del Sur,Caraga,Copra,29.26,15589,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-04-01,2019,4,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.40,87842,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-04-01,2019,4,Rosario,Agusan del Sur,Caraga,Copra,27.34,16505,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-05-01,2019,5,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.21,79496,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-05-01,2019,5,Rosario,Agusan del Sur,Caraga,Copra,27.36,16135,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-06-01,2019,6,Rosario,Agusan del Sur,Caraga,Coconut Mature,8.41,83675,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-06-01,2019,6,Rosario,Agusan del Sur,Caraga,Copra,30.52,18212,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-07-01,2019,7,Rosario,Agusan del Sur,Caraga,Coconut Mature,8.56,80359,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-07-01,2019,7,Rosario,Agusan del Sur,Caraga,Copra,31.36,16610,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-08-01,2019,8,Rosario,Agusan del Sur,Caraga,Coconut Mature,8.67,70345,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-08-01,2019,8,Rosario,Agusan del Sur,Caraga,Copra,29.23,14403,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-09-01,2019,9,Rosario,Agusan del Sur,Caraga,Coconut Mature,8.44,67620,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-09-01,2019,9,Rosario,Agusan del Sur,Caraga,Copra,27.52,13635,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-10-01,2019,10,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.08,77162,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-10-01,2019,10,Rosario,Agusan del Sur,Caraga,Copra,28.85,13634,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-11-01,2019,11,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.55,67035,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-11-01,2019,11,Rosario,Agusan del Sur,Caraga,Copra,30.06,12639,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-12-01,2019,12,Rosario,Agusan del Sur,Caraga,Coconut Mature,11.47,58216,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2019-12-01,2019,12,Rosario,Agusan del Sur,Caraga,Copra,32.92,11994,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-01-01,2020,1,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.63,72306,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-01-01,2020,1,Rosario,Agusan del Sur,Caraga,Copra,29.32,13388,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-02-01,2020,2,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.75,79005,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-02-01,2020,2,Rosario,Agusan del Sur,Caraga,Copra,30.82,13802,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-03-01,2020,3,Rosario,Agusan del Sur,Caraga,Coconut Mature,8.71,79349,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-03-01,2020,3,Rosario,Agusan del Sur,Caraga,Copra,30.05,15745,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-04-01,2020,4,Rosario,Agusan del Sur,Caraga,Coconut Mature,7.88,90029,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-04-01,2020,4,Rosario,Agusan del Sur,Caraga,Copra,26.88,17376,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-05-01,2020,5,Rosario,Agusan del Sur,Caraga,Coconut Mature,7.60,87673,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-05-01,2020,5,Rosario,Agusan del Sur,Caraga,Copra,30.75,14835,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-06-01,2020,6,Rosario,Agusan del Sur,Caraga,Coconut Mature,7.19,80985,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-06-01,2020,6,Rosario,Agusan del Sur,Caraga,Copra,29.54,16259,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-07-01,2020,7,Rosario,Agusan del Sur,Caraga,Coconut Mature,7.78,83764,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-07-01,2020,7,Rosario,Agusan del Sur,Caraga,Copra,33.73,17163,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-08-01,2020,8,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.77,77791,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-08-01,2020,8,Rosario,Agusan del Sur,Caraga,Copra,33.08,14091,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-09-01,2020,9,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.81,74778,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-09-01,2020,9,Rosario,Agusan del Sur,Caraga,Copra,34.72,14098,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-10-01,2020,10,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.82,73123,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-10-01,2020,10,Rosario,Agusan del Sur,Caraga,Copra,34.76,13693,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-11-01,2020,11,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.06,75856,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-11-01,2020,11,Rosario,Agusan del Sur,Caraga,Copra,36.61,13443,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-12-01,2020,12,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.56,69701,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2020-12-01,2020,12,Rosario,Agusan del Sur,Caraga,Copra,39.66,13835,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-01-01,2021,1,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.71,75488,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-01-01,2021,1,Rosario,Agusan del Sur,Caraga,Copra,38.20,13873,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-02-01,2021,2,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.40,80449,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-02-01,2021,2,Rosario,Agusan del Sur,Caraga,Copra,35.49,16194,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-03-01,2021,3,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.71,89888,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-03-01,2021,3,Rosario,Agusan del Sur,Caraga,Copra,33.53,16820,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-04-01,2021,4,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.29,88874,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-04-01,2021,4,Rosario,Agusan del Sur,Caraga,Copra,30.34,16891,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-05-01,2021,5,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.39,86627,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-05-01,2021,5,Rosario,Agusan del Sur,Caraga,Copra,28.50,15770,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-06-01,2021,6,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.28,89314,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-06-01,2021,6,Rosario,Agusan del Sur,Caraga,Copra,32.23,18792,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-07-01,2021,7,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.83,86930,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-07-01,2021,7,Rosario,Agusan del Sur,Caraga,Copra,36.85,15019,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-08-01,2021,8,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.23,80658,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-08-01,2021,8,Rosario,Agusan del Sur,Caraga,Copra,36.57,17138,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-09-01,2021,9,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.01,72149,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-09-01,2021,9,Rosario,Agusan del Sur,Caraga,Copra,39.27,13398,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-10-01,2021,10,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.23,65580,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-10-01,2021,10,Rosario,Agusan del Sur,Caraga,Copra,36.85,12071,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-11-01,2021,11,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.72,65067,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-11-01,2021,11,Rosario,Agusan del Sur,Caraga,Copra,35.70,12195,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-12-01,2021,12,Rosario,Agusan del Sur,Caraga,Coconut Mature,11.32,73798,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2021-12-01,2021,12,Rosario,Agusan del Sur,Caraga,Copra,41.22,14715,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-01-01,2022,1,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.99,68707,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-01-01,2022,1,Rosario,Agusan del Sur,Caraga,Copra,41.56,14616,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-02-01,2022,2,Rosario,Agusan del Sur,Caraga,Coconut Mature,11.54,76875,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-02-01,2022,2,Rosario,Agusan del Sur,Caraga,Copra,39.75,16450,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-03-01,2022,3,Rosario,Agusan del Sur,Caraga,Coconut Mature,11.58,88718,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-03-01,2022,3,Rosario,Agusan del Sur,Caraga,Copra,40.00,15922,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-04-01,2022,4,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.69,84707,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-04-01,2022,4,Rosario,Agusan del Sur,Caraga,Copra,35.48,15516,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-05-01,2022,5,Rosario,Agusan del Sur,Caraga,Coconut Mature,11.36,85502,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-05-01,2022,5,Rosario,Agusan del Sur,Caraga,Copra,36.59,17897,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-06-01,2022,6,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.50,93973,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-06-01,2022,6,Rosario,Agusan del Sur,Caraga,Copra,36.40,15791,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-07-01,2022,7,Rosario,Agusan del Sur,Caraga,Coconut Mature,11.92,87713,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-07-01,2022,7,Rosario,Agusan del Sur,Caraga,Copra,37.70,15844,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-08-01,2022,8,Rosario,Agusan del Sur,Caraga,Coconut Mature,12.69,79419,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-08-01,2022,8,Rosario,Agusan del Sur,Caraga,Copra,36.38,17373,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-09-01,2022,9,Rosario,Agusan del Sur,Caraga,Coconut Mature,12.71,72043,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-09-01,2022,9,Rosario,Agusan del Sur,Caraga,Copra,40.07,15439,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-10-01,2022,10,Rosario,Agusan del Sur,Caraga,Coconut Mature,12.20,77168,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-10-01,2022,10,Rosario,Agusan del Sur,Caraga,Copra,42.84,13649,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-11-01,2022,11,Rosario,Agusan del Sur,Caraga,Coconut Mature,11.45,73075,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-11-01,2022,11,Rosario,Agusan del Sur,Caraga,Copra,42.56,15527,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-12-01,2022,12,Rosario,Agusan del Sur,Caraga,Coconut Mature,11.54,76108,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2022-12-01,2022,12,Rosario,Agusan del Sur,Caraga,Copra,46.05,12027,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-01-01,2023,1,Rosario,Agusan del Sur,Caraga,Coconut Mature,12.43,74729,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-01-01,2023,1,Rosario,Agusan del Sur,Caraga,Copra,47.75,13763,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-02-01,2023,2,Rosario,Agusan del Sur,Caraga,Coconut Mature,11.86,78939,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-02-01,2023,2,Rosario,Agusan del Sur,Caraga,Copra,42.90,16519,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-03-01,2023,3,Rosario,Agusan del Sur,Caraga,Coconut Mature,12.18,87624,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-03-01,2023,3,Rosario,Agusan del Sur,Caraga,Copra,43.94,17225,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-04-01,2023,4,Rosario,Agusan del Sur,Caraga,Coconut Mature,11.94,90115,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-04-01,2023,4,Rosario,Agusan del Sur,Caraga,Copra,40.77,16290,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-05-01,2023,5,Rosario,Agusan del Sur,Caraga,Coconut Mature,11.17,89939,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-05-01,2023,5,Rosario,Agusan del Sur,Caraga,Copra,38.90,18098,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-06-01,2023,6,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.86,82971,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-06-01,2023,6,Rosario,Agusan del Sur,Caraga,Copra,36.44,16848,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-07-01,2023,7,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.95,88531,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-07-01,2023,7,Rosario,Agusan del Sur,Caraga,Copra,36.08,17247,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-08-01,2023,8,Rosario,Agusan del Sur,Caraga,Coconut Mature,11.20,77209,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-08-01,2023,8,Rosario,Agusan del Sur,Caraga,Copra,36.20,16366,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-09-01,2023,9,Rosario,Agusan del Sur,Caraga,Coconut Mature,12.66,81738,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-09-01,2023,9,Rosario,Agusan del Sur,Caraga,Copra,38.98,14255,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-10-01,2023,10,Rosario,Agusan del Sur,Caraga,Coconut Mature,11.55,71808,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-10-01,2023,10,Rosario,Agusan del Sur,Caraga,Copra,39.27,16509,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-11-01,2023,11,Rosario,Agusan del Sur,Caraga,Coconut Mature,12.60,76294,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-11-01,2023,11,Rosario,Agusan del Sur,Caraga,Copra,37.97,14838,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-12-01,2023,12,Rosario,Agusan del Sur,Caraga,Coconut Mature,11.86,77068,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2023-12-01,2023,12,Rosario,Agusan del Sur,Caraga,Copra,37.98,14300,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-01-01,2024,1,Rosario,Agusan del Sur,Caraga,Coconut Mature,12.06,78644,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-01-01,2024,1,Rosario,Agusan del Sur,Caraga,Copra,39.37,15674,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-02-01,2024,2,Rosario,Agusan del Sur,Caraga,Coconut Mature,12.78,74553,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-02-01,2024,2,Rosario,Agusan del Sur,Caraga,Copra,34.71,15382,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-03-01,2024,3,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.62,88319,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-03-01,2024,3,Rosario,Agusan del Sur,Caraga,Copra,37.71,17116,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-04-01,2024,4,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.48,90736,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-04-01,2024,4,Rosario,Agusan del Sur,Caraga,Copra,34.00,19702,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-05-01,2024,5,Rosario,Agusan del Sur,Caraga,Coconut Mature,8.97,89001,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-05-01,2024,5,Rosario,Agusan del Sur,Caraga,Copra,36.47,18208,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-06-01,2024,6,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.52,90087,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-06-01,2024,6,Rosario,Agusan del Sur,Caraga,Copra,36.74,18524,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-07-01,2024,7,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.63,97861,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-07-01,2024,7,Rosario,Agusan del Sur,Caraga,Copra,36.32,17005,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-08-01,2024,8,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.42,84713,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-08-01,2024,8,Rosario,Agusan del Sur,Caraga,Copra,35.28,17310,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-09-01,2024,9,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.03,76170,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-09-01,2024,9,Rosario,Agusan del Sur,Caraga,Copra,40.05,14731,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-10-01,2024,10,Rosario,Agusan del Sur,Caraga,Coconut Mature,11.15,75713,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-10-01,2024,10,Rosario,Agusan del Sur,Caraga,Copra,37.01,15412,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-11-01,2024,11,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.63,74985,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-11-01,2024,11,Rosario,Agusan del Sur,Caraga,Copra,37.67,13156,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-12-01,2024,12,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.47,78453,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2024-12-01,2024,12,Rosario,Agusan del Sur,Caraga,Copra,34.80,16855,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-01-01,2025,1,Rosario,Agusan del Sur,Caraga,Coconut Mature,11.22,78864,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-01-01,2025,1,Rosario,Agusan del Sur,Caraga,Copra,34.04,16945,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-02-01,2025,2,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.12,89000,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-02-01,2025,2,Rosario,Agusan del Sur,Caraga,Copra,34.31,15874,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-03-01,2025,3,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.62,93545,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-03-01,2025,3,Rosario,Agusan del Sur,Caraga,Copra,31.43,17556,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-04-01,2025,4,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.33,91170,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-04-01,2025,4,Rosario,Agusan del Sur,Caraga,Copra,29.89,19958,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-05-01,2025,5,Rosario,Agusan del Sur,Caraga,Coconut Mature,8.38,93811,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-05-01,2025,5,Rosario,Agusan del Sur,Caraga,Copra,34.07,18247,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-06-01,2025,6,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.87,91372,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-06-01,2025,6,Rosario,Agusan del Sur,Caraga,Copra,31.58,17811,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-07-01,2025,7,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.21,90552,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-07-01,2025,7,Rosario,Agusan del Sur,Caraga,Copra,31.88,18774,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-08-01,2025,8,Rosario,Agusan del Sur,Caraga,Coconut Mature,9.98,90242,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-08-01,2025,8,Rosario,Agusan del Sur,Caraga,Copra,35.03,15519,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-09-01,2025,9,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.96,86068,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-09-01,2025,9,Rosario,Agusan del Sur,Caraga,Copra,38.22,15538,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-10-01,2025,10,Rosario,Agusan del Sur,Caraga,Coconut Mature,10.29,81440,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-10-01,2025,10,Rosario,Agusan del Sur,Caraga,Copra,42.72,14790,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-11-01,2025,11,Rosario,Agusan del Sur,Caraga,Coconut Mature,11.30,75499,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-11-01,2025,11,Rosario,Agusan del Sur,Caraga,Copra,43.93,15258,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-12-01,2025,12,Rosario,Agusan del Sur,Caraga,Coconut Mature,11.45,81103,PHP/kg,SYNTHETIC - NOT OFFICIAL
+2025-12-01,2025,12,Rosario,Agusan del Sur,Caraga,Copra,47.53,16548,PHP/kg,SYNTHETIC - NOT OFFICIAL
